@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShoesYou | Tu Estilo, Tu Camino</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuente Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+       <!-- Navegación -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <!-- Asegúrate de que logo.png esté en la misma carpeta o ajusta la ruta -->
+                <img src="Logo.png.png" title="ShoesYou" class="Logo-img" style="height: 50px; width: auto;">
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#coleccion">Colección</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto" class="btn-nav">Contáctanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Encuentra tu par perfecto</h1>
+            <p>Comodidad y estilo en cada paso. Descubre la nueva colección ShoesYou.</p>
+            <a href="#coleccion" class="btn-primary">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <!-- Colección Destacada -->
+    <section id="coleccion" class="collection">
+        <div class="container">
+            <h2 class="section-title">Destacados</h2>
+            <div class="product-grid">
+                <!-- Producto 1 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Zapatilla Roja">
+                    <div class="card-info">
+                        <h3>Urban Runner</h3>
+                        <p>$89.99</p>
+                    </div>
+                </article>
+                <!-- Producto 2 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80" alt="Zapatilla Verde">
+                    <div class="card-info">
+                        <h3>Retro Classic</h3>
+                        <p>$109.99</p>
+                    </div>
+                </article>
+                <!-- Producto 3 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80" alt="Zapato Casual">
+                    <div class="card-info">
+                        <h3>Daily Comfort</h3>
+                        <p>$74.99</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Hablemos</h2>
+                <p>¿Tienes dudas sobre tallas o envíos? Escríbenos y te responderemos en menos de 24 horas.</p>
+                <div class="info-item">📍 Av. Moda 123, Ciudad</div>
+                <div class="info-item">📧 hola@shoesyou.com</div>
+            </div>
+            
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('¡Gracias por contactar a ShoesYou! Te responderemos pronto.');">
+                <input type="text" placeholder="Tu Nombre" required>
+                <input type="email" placeholder="Tu Correo Electrónico" required>
+                <textarea rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                <button type="submit" class="btn-primary">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ShoesYou. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+/* === VARIABLES & RESET === */
+:root {
+    --primary: #1a1a1a;
+    --accent: #ff6b35;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0,0,0,0.08);
+    --radius: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary);
+    line-height: 1.6;
+    background-color: var(--white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; border-radius: var(--radius); }
+
+/* === BOTONES === */
+.btn-primary {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--white);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn-primary:hover {
+    background: #e55a2b;
+    transform: translateY(-2px);
+}
+
+/* === NAVBAR === */
+.navbar {
+    position: fixed;
+    top: 0; width: 100%;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo { font-size: 1.5rem; font-weight: 700; }
+.logo span { color: var(--accent); }
+
+.nav-links { display: flex; gap: 30px; align-items: center; }
+.nav-links a:hover { color: var(--accent); }
+.btn-nav { 
+    background: var(--primary); 
+    color: var(--white) !important; 
+    padding: 8px 20px; 
+    border-radius: 50px; 
+}
+
+/* === HERO === */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('https://images.unsplash.com/photo-1556906781-9a412961d28c?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    padding: 0 20px;
+}
+
+.hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 20px; }
+.hero p { font-size: 1.2rem; margin-bottom: 30px; opacity: 0.9; }
+
+/* === COLECCIÓN === */
+.collection { padding: 100px 0; background: var(--light); }
+.section-title { 
+    text-align: center; 
+    font-size: 2.5rem; 
+    margin-bottom: 60px; 
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.product-card:hover { transform: translateY(-8px); }
+.product-card img { width: 100%; height: 300px; object-fit: cover; }
+.card-info { padding: 20px; }
+.card-info h3 { font-size: 1.2rem; margin-bottom: 5px; }
+.card-info p { color: var(--accent); font-weight: 700; font-size: 1.1rem; }
+
+/* === CONTACTO === */
+.contact { padding: 100px 0; }
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.contact-info h2 { font-size: 2.5rem; margin-bottom: 20px; }
+.info-item { margin-top: 20px; font-size: 1.1rem; color: var(--gray); }
+
+.contact-form { display: flex; flex-direction: column; gap: 15px; }
+.contact-form input, .contact-form textarea {
+    padding: 15px;
+    border: 2px solid #eee;
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border 0.3s;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+/* === FOOTER === */
+footer {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 0;
+    margin-top: auto;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    .nav-links { display: none; /* En producción agregarías un menú hamburguesa JS */ }
+    .contact-container { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2.5rem; }
+}
+
+/* === LOGO IMG === */
+.logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    /* AQUÍ ESTÁ LA MAGIA: Limitamos la altura */
+    height: 45px;  /* Tamaño ideal para navbar. Sube a 50px si lo quieres más grande */
+    width: auto;   /* Mantiene la proporción para que no se deforme */
+    
+    /* Un poco de espacio para que no pegue al borde */
+    margin-right: 10px;
+}
+
+/* Ajuste para móviles: un poquito más chico */
+@media (max-width: 768px) {
+    .logo-img {
+        height: 35px;
+    }
+}
